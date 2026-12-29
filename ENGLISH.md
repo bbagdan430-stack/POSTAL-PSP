@@ -1,6 +1,6 @@
 # POSTAL (1997) for PSP Street
 
-[Download build 30](https://github.com/bbagdan430-stack/POSTAL-PSP/releases/download/build-30/POSTAL-PSP-30.zip) · [Gameplay videos](README.md#геймплей) · [Source and build notes](DEVELOPMENT.md)
+[Download v1.0.0](https://github.com/bbagdan430-stack/POSTAL-PSP/releases/download/v1.0.0/POSTAL-PSP-v1.0.0.zip) · [Gameplay videos](README.md#геймплей) · [Source and build notes](DEVELOPMENT.md)
 
 An unofficial single-player port of [Running With Scissors' original engine](https://github.com/RWS-Studios/POSTAL-SourceCode) targeting the homebrew-enabled PSP Street E1000. This is an experimental release with a 30 FPS gameplay cap. Use your own [original Steam installation](https://store.steampowered.com/app/232770/POSTAL/). Game data is not included.
 
@@ -18,6 +18,6 @@ Move with the analog stick. Fire with the four face buttons, combining adjacent 
 
 ## Status
 
-The project began with the owner's Steam copy and real PSP tests. Most of the PSP port was written through iterative prompting with OpenAI Codex. The original game engine is by Running With Scissors. An early build could power off the PSP when entering submenus. After alignment fixes the owner completed Home and Tokyo on build 18. Build 29 tested entry into 22 maps in PPSSPP. Build 30 adds frame pacing. The included clips show build 30 in PPSSPP with sound off.
+The project began with the owner's Steam copy and real PSP tests. Most of the PSP port was written through iterative prompting with OpenAI Codex. The original game engine is by Running With Scissors. An early build could power off the PSP when entering submenus. After alignment fixes the owner completed Home and Tokyo on an early test build. All 22 maps were opened in PPSSPP during development. Version 1.0.0 adds frame pacing. The included clips show v1.0.0 in PPSSPP with sound off.
 
 Crowds can still cause frame drops. Saves resume at the beginning of a level. Some text is small and some ambient samples may be missing. Multiplayer is disabled. A full hardware playthrough is still needed. Please include firmware, hardware, build, map and reproduction steps in [bug reports](https://github.com/bbagdan430-stack/POSTAL-PSP/issues). Code is licensed under [GPL v2](LICENSE).
